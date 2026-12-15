@@ -17,6 +17,9 @@
     <li>Lab 4: Using Single Row Functions to Customize Output</li>
     <li>Lab 5: Reporting Aggregated Data Using the Group Functions</li>
     <li>Lab 6: Displaying Data from Multiple Tables Using "Joins"</li>
+    <li>Lab 9: Manipulating Data using DML Statements </li>
+    <li>Lab 10: Using DDL Statements to Create and Manage Tables </li>
+    <li>Lab 11: Indexes, Views, and Data Control Language </li>
 </ul>
 
 <h2>Some Pracrice Problems</h2>
