@@ -28,4 +28,5 @@
     <li>DataBase, Tables creation and insertion, Foreign Key and SELECT</li>
     <li>ALTER, UPDATE and WHERE queries</li>
     <li>DML and DDL queries practice</li>
+    <li>JOINS queries practice</li>
 </ul>
